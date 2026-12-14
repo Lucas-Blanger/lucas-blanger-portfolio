@@ -55,12 +55,6 @@
   "see_articles": "Ver Artigos",
   "read_more": "Ler mais",
   "back_home": "Voltar",
-  "title_1": "Bancos de Dados a Serviço da Sustentabilidade: Monitoramento e Redução de Impactos Ambientais por Meio da Tecnologia",
-  "desc_1": "Os impactos ambientais se intensificam, exigindo soluções eficazes. Este artigo investiga o uso de bancos de dados para monitorar e mitigar danos ecológicos, integrando dados de sensores IoT, APIs públicas e registros institucionai",
-  "title_2": "DESENVOLVIMENTO E VALIDAÇÃO DE UM JOGO DIGITAL PARA O ENSINO DE ASTRONOMIA NAS SÉRIES FINAIS DO ENSINO FUNDAMENTAL",
-  "desc_2": "O presente trabalho desenvolve e aplica na prática um jogo digital para ampliar o ensino de astronomia no ambiente escolar das séries finais do ensino fundamental.",
-  "title_3": "DESENVOLVIMENTO E IMPLEMENTAÇÃO DE JOGOS CLÁSSICOS NO ARDUINO UNO",
-  "desc_3": "Este projeto tem como objetivo o desenvolvimento e a implementação de jogos clássicos interativos utilizando a plataforma Arduino Uno. Foram recriados três jogos: Snake Game, Dino Runner e Brick Breaker.",
   "title_4": "Desenvolvimento de uma Plataforma de E-commerce para Artigos de Churrasco Integrada a uma API REST",
   "desc_4": "Este projeto apresenta o desenvolvimento de uma plataforma de e-commerce especializada em artigos para churrasco, criada para a empresa NegoMaq Couros & Facas. A solução utiliza Vue.js/Quasar, Flask, MySQL e integrações com Mercado Pago e Melhor Envio, oferecendo funcionalidades como cadastro de produtos, autenticação, carrinho e gestão de pedidos. O sistema demonstra ser uma alternativa acessível, escalável e adequada para microempresas brasileiras.",
   "agroclima_short": "Plataforma de monitoramento climático agrícola com API REST em Django, dados de clima em tempo real, notícias do agronegócio e rastreamento de preços de commodities.",
@@ -83,5 +77,7 @@
   "theme_light": "Ativar tema claro",
   "theme_dark": "Ativar tema escuro",
   "title_7": "Marie Studio: Extensão para Visual Studio Code com Montador Integrado para a Arquitetura Didática MARIE",
-  "desc_7": "Este projeto apresenta o desenvolvimento da Marie Studio, uma extensão de código aberto em TypeScript para o Visual Studio Code voltada ao ensino da arquitetura didática MARIE. A solução unifica no mesmo editor realce de sintaxe, montador de duas passagens, diagnósticos em tempo real, IntelliSense e um simulador visual do datapath."
+  "desc_7": "Este projeto apresenta o desenvolvimento da Marie Studio, uma extensão de código aberto em TypeScript para o Visual Studio Code voltada ao ensino da arquitetura didática MARIE. A solução unifica no mesmo editor realce de sintaxe, montador de duas passagens, diagnósticos em tempo real, IntelliSense e um simulador visual do datapath.",
+  "title_8": "Sistema de Controle de Acesso com Reconhecimento Facial em Raspberry Pi: Projeto de uma Máquina de Estados Finitos em Circuito Digital",
+  "desc_8": "Este projeto apresenta o SAFE, um sistema de controle de acesso que integra reconhecimento facial em Raspberry Pi (Python e OpenCV) a uma Máquina de Estados Finitos implementada em circuito digital sequencial com CIs 74LS. A solução conta ainda com cadastro via API em FastAPI, SQLite e painel web."
 }

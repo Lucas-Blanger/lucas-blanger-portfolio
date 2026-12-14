@@ -8,24 +8,6 @@ export default function ArticlesPage() {
 
   const articles = [
     {
-      id: 1,
-      title: "title_1",
-      desc: "desc_1",
-      pdf: "/Bancos de Dados a Serviço da Sustentabilidade_ Monitoramento e Redução de Impactos Ambientais por Meio da Tecnologia.pdf",
-    },
-    {
-      id: 2,
-      title: "title_2",
-      desc: "desc_2",
-      pdf: "/DESENVOLVIMENTO E VALIDAÇÃO DE UM JOGO DIGITAL PARA O ENSINO DE ASTRONOMIA NAS SÉRIES FINAIS DO ENSINO FUNDAMENTAL.pdf",
-    },
-    {
-      id: 3,
-      title: "title_3",
-      desc: "desc_3",
-      pdf: "/DESENVOLVIMENTO E IMPLEMENTAÇÃO DE JOGOS CLÁSSICOS NO ARDUINO UNO.pdf",
-    },
-    {
       id: 4,
       title: "title_4",
       desc: "desc_4",
@@ -48,6 +30,12 @@ export default function ArticlesPage() {
       title: "title_7",
       desc: "desc_7",
       pdf: "/Marie_studio_Desenvolvimento_de_Extensao_para_Visual_Studio_Code_com_Montador_Integrado_para_a_Arquitetura_Didatica_MARIE.pdf",
+    },
+    {
+      id: 8,
+      title: "title_8",
+      desc: "desc_8",
+      pdf: "/Sistema_de_Controle_de_Acesso_com_Reconhecimento_Facial_em_Raspberry Pi_Projeto_de_uma_Maquina_de_Estados_Finitos_em_Circuito_Digital.pdf",
     },
   ];
 
