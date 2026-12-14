@@ -1,4 +1,5 @@
 import { useEffect, useState, type ReactNode } from "react";
+import { createPortal } from "react-dom";
 import { FiX, FiChevronLeft, FiChevronRight } from "react-icons/fi";
 import { useTranslation } from "react-i18next";
 
@@ -15,6 +16,7 @@ import {
   FaReact,
   FaGithub,
   FaItchIo,
+  FaPuzzlePiece,
 } from "react-icons/fa";
 import {
   SiCplusplus,
@@ -48,6 +50,7 @@ interface Project {
   longDesc: string;
   cover: string;
   repo?: string;
+  marketplace?: string;
   itch?: string;
   postman?: string;
   stack: StackItem[];
@@ -114,7 +117,10 @@ const projects: Project[] = [
     repo: "https://github.com/Lucas-Blanger/Agendify",
     stack: [
       { name: "Python", icon: <FaPython color="#3776AB" /> },
-      { name: "Django Rest Framework", icon: <SiDjango className="text-[#092E20] dark:text-[#44B78B]" /> },
+      {
+        name: "Django Rest Framework",
+        icon: <SiDjango className="text-[#092E20] dark:text-[#44B78B]" />,
+      },
       { name: "PostgreSQL", icon: <SiPostgresql color="#336791" /> },
       { name: "Docker", icon: <FaDocker color="#2496ED" /> },
       { name: "Git/GitHub", icon: <FaGitAlt color="#F05032" /> },
@@ -135,7 +141,10 @@ const projects: Project[] = [
     repo: "https://github.com/Lucas-Blanger/AgroClima",
     stack: [
       { name: "Python", icon: <FaPython color="#3776AB" /> },
-      { name: "Django Rest Framework", icon: <SiDjango className="text-[#092E20] dark:text-[#44B78B]" /> },
+      {
+        name: "Django Rest Framework",
+        icon: <SiDjango className="text-[#092E20] dark:text-[#44B78B]" />,
+      },
       { name: "PostgreSQL", icon: <SiPostgresql color="#336791" /> },
       { name: "Docker", icon: <FaDocker color="#2496ED" /> },
       {
@@ -250,6 +259,27 @@ const projects: Project[] = [
       "/assets/img/automationhouse/automantionhouse.webp",
     ],
   },
+  {
+    id: "marie_studio",
+    title: "Marie Studio",
+    shortDesc: "marie_studio_short",
+    longDesc: "marie_studio_long",
+    cover: "/assets/img/marie-studio/logo.webp",
+    repo: "https://github.com/Lucas-Blanger/Marie_Studio.git",
+    marketplace:
+      "https://marketplace.visualstudio.com/items?itemName=marie-studio.marie-studio",
+    stack: [
+      { name: "TypeScript", icon: <SiTypescript color="#3178C6" /> },
+      { name: "HTML5", icon: <FaHtml5 color="#E34F26" /> },
+      { name: "CSS3", icon: <FaCss3Alt color="#1572B6" /> },
+      { name: "Git/GitHub", icon: <FaGitAlt color="#F1502F" /> },
+    ],
+    gallery: [
+      "/assets/img/marie-studio/fig1.webp",
+      "/assets/img/marie-studio/fig2.webp",
+      "/assets/img/marie-studio/fig4.webp",
+    ],
+  },
 ];
 
 export default function Projects() {
@@ -274,10 +304,13 @@ export default function Projects() {
       </div>
 
       {active && (
-        <ProjectModal
-          data={projects.find((p): p is Project => p.id === active)}
-          onClose={() => setActive(null)}
-        />
+        createPortal(
+          <ProjectModal
+            data={projects.find((p): p is Project => p.id === active)}
+            onClose={() => setActive(null)}
+          />,
+          document.body,
+        )
       )}
     </section>
   );
@@ -310,9 +343,7 @@ function ProjectCard({ data, onOpen }: ProjectCardProps) {
 
       <div className="p-5 flex-1 flex flex-col justify-between">
         <div>
-          <h3 className="text-2xl font-semibold text-accent">
-            {data.title}
-          </h3>
+          <h3 className="text-2xl font-semibold text-accent">{data.title}</h3>
           <p className="text-sm mt-2 text-muted line-clamp-3">
             {t(data.shortDesc)}
           </p>
@@ -405,6 +436,17 @@ function ProjectModal({ data, onClose }: ProjectModalProps) {
             className="inline-flex items-center gap-2 text-accent hover:text-accent-strong mb-8"
           >
             <FaGithub /> {t("github")}
+          </a>
+        )}
+
+        {data.marketplace && (
+          <a
+            href={data.marketplace}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="inline-flex items-center gap-2 text-accent hover:text-accent-strong mb-8 ml-6"
+          >
+            <FaPuzzlePiece /> {t("extension")}
           </a>
         )}
 
