@@ -2,6 +2,8 @@ import {
   FaHtml5,
   FaCss3Alt,
   FaJs,
+  FaReact,
+  FaJava,
   FaNodeJs,
   FaPython,
   FaDocker,
@@ -11,6 +13,8 @@ import {
   FaChartLine,
 } from "react-icons/fa";
 import {
+  SiTypescript,
+  SiSpringboot,
   SiCplusplus,
   SiMysql,
   SiPostgresql,
@@ -34,6 +38,8 @@ const skills = [
       { name: "HTML5", icon: <FaHtml5 color="#E34F26" />, level: 90 },
       { name: "CSS3", icon: <FaCss3Alt color="#1572B6" />, level: 85 },
       { name: "JavaScript", icon: <FaJs color="#F7DF1E" />, level: 80 },
+      { name: "TypeScript", icon: <SiTypescript color="#3178C6" />, level: 75 },
+      { name: "React", icon: <FaReact color="#61DAFB" />, level: 75 },
     ],
   },
   {
@@ -41,6 +47,7 @@ const skills = [
     items: [
       { name: "Python", icon: <FaPython color="#3776AB" />, level: 80 },
       { name: "C++", icon: <SiCplusplus color="#00599C" />, level: 80 },
+      { name: "Java", icon: <FaJava color="#ED8B00" />, level: 75 },
       { name: "Node.js", icon: <FaNodeJs color="#339933" />, level: 30 },
     ],
   },
@@ -48,16 +55,37 @@ const skills = [
     category: "Frameworks",
     items: [
       { name: "Flask", icon: <SiFlask className="text-fg" />, level: 80 },
-      { name: "Django Rest", icon: <SiDjango className="text-[#092E20] dark:text-[#44B78B]" />, level: 80 },
+      {
+        name: "Django Rest",
+        icon: <SiDjango className="text-[#092E20] dark:text-[#44B78B]" />,
+        level: 80,
+      },
       { name: "FastAPI", icon: <SiFastapi color="#009688" />, level: 80 },
-      { name: "Express.js", icon: <SiExpress className="text-fg" />, level: 30 },
+      {
+        name: "Spring Boot",
+        icon: <SiSpringboot color="#6DB33F" />,
+        level: 75,
+      },
+      {
+        name: "Express.js",
+        icon: <SiExpress className="text-fg" />,
+        level: 30,
+      },
     ],
   },
   {
     category: "Data Analysis / Machine Learning",
     items: [
-      { name: "Pandas", icon: <SiPandas className="text-[#150458] dark:text-[#a5a1ff]" />, level: 75 },
-      { name: "Numpy", icon: <SiNumpy className="text-[#013243] dark:text-[#4DABCF]" />, level: 75 },
+      {
+        name: "Pandas",
+        icon: <SiPandas className="text-[#150458] dark:text-[#a5a1ff]" />,
+        level: 75,
+      },
+      {
+        name: "Numpy",
+        icon: <SiNumpy className="text-[#013243] dark:text-[#4DABCF]" />,
+        level: 75,
+      },
       { name: "Matplotlib", icon: <FaChartLine color="#11557C" />, level: 75 },
       {
         name: "Scikit-learn",
@@ -111,7 +139,9 @@ export default function Skills() {
                     <div className="w-full">
                       <div className="flex justify-between text-base font-medium text-fg mb-1">
                         <span>{skill.name}</span>
-                        <span className="text-sm text-muted">{skill.level}%</span>
+                        <span className="text-sm text-muted">
+                          {skill.level}%
+                        </span>
                       </div>
                       <div className="w-full bg-line/70 h-2.5 rounded-full overflow-hidden">
                         <div
