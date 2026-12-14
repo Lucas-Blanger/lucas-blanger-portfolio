@@ -22,6 +22,10 @@ const achievements = [
     icon: <FaMedal className="text-orange-500 dark:text-orange-400" />,
     texto: "p_achievement",
   },
+  {
+    icon: <FaMedal className="text-orange-500 dark:text-orange-400" />,
+    texto: "q_achievement",
+  },
 ];
 
 export default function Achievements() {
