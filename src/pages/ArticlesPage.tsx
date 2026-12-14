@@ -43,6 +43,12 @@ export default function ArticlesPage() {
       desc: "desc_6",
       pdf: "/O_Problema_de_Josephus__Análise_e_Soluções_sob_Diferentes_Paradigmas.pdf",
     },
+    {
+      id: 7,
+      title: "title_7",
+      desc: "desc_7",
+      pdf: "/Marie_studio_Desenvolvimento_de_Extensao_para_Visual_Studio_Code_com_Montador_Integrado_para_a_Arquitetura_Didatica_MARIE.pdf",
+    },
   ];
 
   return (
@@ -64,10 +70,7 @@ export default function ArticlesPage() {
 
         <div className="grid sm:grid-cols-2 gap-8 mb-12">
           {articles.map((article) => (
-            <div
-              key={article.id}
-              className="card card-hover flex flex-col p-6"
-            >
+            <div key={article.id} className="card card-hover flex flex-col p-6">
               <h2 className="text-2xl font-semibold text-accent mb-2">
                 {t(article.title)}
               </h2>

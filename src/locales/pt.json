@@ -81,5 +81,7 @@
   "dbc_title": "Software Engineer Intern | DBC Company",
   "dbc_description": "Atuação no desenvolvimento, teste e manutenção de sistemas para clientes corporativos, em equipes multidisciplinares.",
   "theme_light": "Ativar tema claro",
-  "theme_dark": "Ativar tema escuro"
+  "theme_dark": "Ativar tema escuro",
+  "title_7": "Marie Studio: Extensão para Visual Studio Code com Montador Integrado para a Arquitetura Didática MARIE",
+  "desc_7": "Este projeto apresenta o desenvolvimento da Marie Studio, uma extensão de código aberto em TypeScript para o Visual Studio Code voltada ao ensino da arquitetura didática MARIE. A solução unifica no mesmo editor realce de sintaxe, montador de duas passagens, diagnósticos em tempo real, IntelliSense e um simulador visual do datapath."
 }
