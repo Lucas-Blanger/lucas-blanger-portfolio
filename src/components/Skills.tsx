@@ -18,6 +18,7 @@ import {
   SiCplusplus,
   SiMysql,
   SiPostgresql,
+  SiMongodb,
   SiExpress,
   SiFlask,
   SiGodotengine,
@@ -99,6 +100,7 @@ const skills = [
     items: [
       { name: "MySQL", icon: <SiMysql color="#4479A1" />, level: 90 },
       { name: "PostgreSQL", icon: <SiPostgresql color="#336791" />, level: 90 },
+      { name: "MongoDB", icon: <SiMongodb color="#47A248" />, level: 70 },
       { name: "Redis", icon: <SiRedis color="#DC382D" />, level: 50 },
     ],
   },
