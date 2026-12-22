@@ -10,13 +10,16 @@ import TimeLine from "@/components/TimeLine";
 import Experience from "@/components/Experience";
 import Articles from "@/components/Articles";
 import AnimatedBackground from "@/components/AnimatedBackground";
+import { useTranslation } from "react-i18next";
 
 function App() {
+  const { t } = useTranslation();
   return (
     <div className="relative font-sans text-fg">
+      <a className="skip-link" href="#main-content">{t("skip_to_content")}</a>
       <AnimatedBackground />
       <Navbar />
-      <main>
+      <main id="main-content" tabIndex={-1}>
         <Hero />
         <About />
         <TimeLine />
